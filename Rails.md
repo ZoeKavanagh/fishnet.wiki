@@ -1,6 +1,6 @@
-## The Basics
+#### The Basics
 
-Run these commands to set up rails with postgresql:
+Run these commands to set up rails with Postgresql:
 
 ```
 $ gem install rails - installs rails using ruby gems
@@ -20,12 +20,20 @@ Run this command to install RSpec Rails:
 $ gem install rspec-rails
 ```
 
-Add rspec-rails to the :test and :development groups in the Gemfile:
+Open your text editor and in your Gemfile add rspec-rails to the :test and :development groups section:
 
 ```
 group :test, :development￼ do
   'gem rspec-rails', '~> 3.7.0'
 end
+```
+
+Then run these commands to create and migrate the database for the test environment
+
+```
+$ rails generate rspec:install
+$ bin/rails db:create
+$ bin/rails db:migrate
 ```
 
 
