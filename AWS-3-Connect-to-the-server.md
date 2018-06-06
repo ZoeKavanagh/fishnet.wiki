@@ -37,6 +37,18 @@ Enter SECRET KEY
 
 I've provided an ssh key (a certificate for secure access).  We need to put it in the right folder.
 
+Check that your .ssh folder exists
+```
+cd ~
+ls -a
+```
+
+If folder is not there, create a directory for .ssh
+
+```
+mkdir .ssh
+```
+
 Assuming the file is in the downloads folder:
 ```
 cd ~
