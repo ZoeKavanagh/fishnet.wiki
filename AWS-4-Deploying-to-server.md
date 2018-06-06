@@ -2,7 +2,6 @@ This should be a very simple process with _Elastic Beanstalk_ as we've currently
 
 ```
 eb deploy
-
 ```
 
 If this works successfully, EC2 will print to the terminal the various steps its completing until it stops. 
