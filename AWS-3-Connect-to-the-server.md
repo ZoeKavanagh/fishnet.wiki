@@ -16,7 +16,7 @@ brew install awsebcli
 2. Go to the IAM dashboard.
 3. Select the 'Rotate your access keys' dropdown and click 'Manage User Access Keys'.
 4. Go to 'Security credentials' tab, and click the 'Creat access key' button.
-**5. Download the CSV and keep safe - you won't be able to access the secret bit otherwise.**
+5. Download the CSV and keep safe - you won't be able to access the secret bit otherwise.
 
 #### Login to eb for the first time
 
