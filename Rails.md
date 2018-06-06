@@ -11,7 +11,7 @@ $ rails new fishnet --database=postgresql - creates a Rails app configured for P
 Change into your fishnet directory and run the following:
 ```
 $ bundle install - installs the software packages
-$ rake db:setup - to run the database
+$ rake db:setup - to run the database (might be worthwhile to check TablePlus if databases have been created)
 $ rails server (or rails s) - starts the server; check for any errors on the webpage at localhost:3000
 ```
 
@@ -22,13 +22,14 @@ Run this command to install RSpec Rails:
 
 ```
 $ gem install rspec-rails
+$ bundle install
 ```
 
-Open your text editor and in your Gemfile add rspec-rails to the :test and :development groups section:
+Open your text editor and in your Gemfile add the following to the 'group :development, :test' section:
 
 ```
-group :test, :development￼ do
-  'gem rspec-rails', '~> 3.7.0'
+group :development, :test do
+  gem 'rspec-rails', '~> 3.7.0'
 end
 ```
 
