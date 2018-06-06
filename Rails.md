@@ -37,8 +37,6 @@ Then run these commands to create and migrate the database for the test environm
 
 ```
 $ rails generate rspec:install
-$ bin/rails db:create
-$ bin/rails db:migrate
 ```
 
 
