@@ -16,7 +16,7 @@
 brew install awsebcli
 ```
 
-### 2. Get credentials from AWS
+#### 2. Get credentials from AWS
 
 1. [Login into the AWS portal](https://333051901029.signin.aws.amazon.com/console)
 2. Go to the IAM dashboard.
