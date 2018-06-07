@@ -18,10 +18,12 @@
 
         `<p class="alert"><%=alert %></p>`
 
+    - `rails generate devise:views` (Run this to customise the views. This will create a new devise folder in views)
+
 - `rails generate devise User` (will generate a User model)
 - `rake db:migrate`
 - `rails s` (might be a good idea to check rake routes to see which routes devise has pre-made)
-- `rails generate devise:views` (Run this to customise the views. This will create a new devise folder in views)
+
 
 
 
