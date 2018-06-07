@@ -10,6 +10,7 @@
     - paste this in **config/environments/development.rb** file:
 
       `config.action_mailer.default_url_options = { host: 'localhost', port: 3000 }`
+    - replace the "host" and "port" with production URL
 
 - `rails generate devise User` (will generate a User model)
 - `rake db:migrate`
