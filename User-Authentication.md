@@ -1,17 +1,20 @@
 # User Authentication
 
-## Notes from Authentication
+## Commands for Setting up Devise
 
-- gem install devise
-- bundle install
-- rails s
-- rails generate devise:install
-- go through command prompts in terminal for manual setup
-- rails generate devise User (will generate a User model)
-- rake db:migrate
-- rails s
-- (rake routes to check which routes devise has pre-made)
-- rails generate devise:views (to customise the views; will create a new devise folder in views)
+- `gem install devise`
+- `bundle install`
+- `rails s`
+- `rails generate devise:install`
+- go through command prompts displayed in the terminal for manual setup
+    - paste this in **config/environments/development.rb** file:
+
+      `config.action_mailer.default_url_options = { host: 'localhost', port: 3000 }`
+
+- `rails generate devise User` (will generate a User model)
+- `rake db:migrate`
+- `rails s` (might be a good idea to check rake routes to see which routes devise has pre-made)
+- `rails generate devise:views` (Run this to customise the views. This will create a new devise folder in views)
 
 in views>layouts>application.html.erb BEFORE "<%=yield%>"
 ```
