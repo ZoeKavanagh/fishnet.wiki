@@ -10,18 +10,20 @@
     - paste this in **config/environments/development.rb** file:
 
       `config.action_mailer.default_url_options = { host: 'localhost', port: 3000 }`
-    - replace the "host" and "port" with production URL
+      - replace the "host" and "port" with production URL
+    
+    - in **views/layouts/application.html.erb BEFORE "<%=yield%>"**, paste the following codes:
+
+        `<p class="notice"><%=notice %></p>`
+
+        `<p class="alert"><%=alert %></p>`
 
 - `rails generate devise User` (will generate a User model)
 - `rake db:migrate`
 - `rails s` (might be a good idea to check rake routes to see which routes devise has pre-made)
 - `rails generate devise:views` (Run this to customise the views. This will create a new devise folder in views)
 
-in views>layouts>application.html.erb BEFORE "<%=yield%>"
-```
-  <p class="notice"><%=notice %></p>
-  <p class="alert"><%=alert %></p>
-```
+
 
 - Methods:
 user_signed_in?
