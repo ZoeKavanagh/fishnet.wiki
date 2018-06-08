@@ -1,5 +1,3 @@
-Devise's [README](https://github.com/plataformatec/devise)
-
 ### Devise Setup
 
 - Add the following line to the Gemfile: `gem 'devise'`
@@ -84,6 +82,6 @@ end
 ```
 Note the line **protect_from_forgery with: :expection**. This line was included in the Acebook template but prevents the app from running. We will look into this further next week, but it has been commented out for now.
 
-
+Devise's [README](https://github.com/plataformatec/devise)
 
 
