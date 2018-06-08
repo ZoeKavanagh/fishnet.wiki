@@ -1,4 +1,4 @@
-### Commands for Setting up Devise
+### Devise Setup
 
 - Add the following line to the Gemfile: `gem 'devise'`
 - `bundle install`
