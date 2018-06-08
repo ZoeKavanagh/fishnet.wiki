@@ -1,6 +1,7 @@
-#### Tests so far
-1. User can get to posts feed
-2. User can view a post
+#### How it works so far
+
+#### Summary of test coverage
+
 
 #### Decisions made
 1. Using the rails generator command, after some googling, settled on using the multiple rather than the singular, i.e.:
