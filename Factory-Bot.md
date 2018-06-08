@@ -6,7 +6,14 @@ Factory_bot specifically helps with very simple syntax so that's easy for us to 
 
 ### Setting up factory bot
 
-TBC
+[The official setup is fine](https://github.com/thoughtbot/factory_bot/blob/master/GETTING_STARTED.md) other than one stage. spec/support/factor_bot.rb should look like this:
+```ruby
+require 'factory_bot'
+
+RSpec.configure do |config|
+  config.include FactoryBot::Syntax::Methods
+end
+```
 
 ### How we think we need to use it
 
@@ -22,7 +29,7 @@ FactoryBot.define do
 end
 ```
 
-**create**
+**Create states in RSpec**
 ```ruby
 before (:each) do
   create(:post)
