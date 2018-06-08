@@ -39,6 +39,8 @@ Add the below code to **app/views/layouts/application.html.erb**
   <%= yield %>
 </body>
 ```
+If you would like to see the corresponding Controller Action for the above methods,
+(such as destroy_user_session_path) type `rake routes` into your terminal.
 
 Also do the following if you would like to add fields for entering first and last name:    
 
@@ -65,7 +67,7 @@ t.string :lastname
 At this stage, if we run the app and sign up, we get the below error in the terminal:
 **Unpermitted parameters: :firstname, :lastname**
 
-To overcome this, add the following to **app/controllers/application_controller.rb**:
+To resolve this, add the following to **app/controllers/application_controller.rb**:
 ```
 class ApplicationController < ActionController::Base
   # protect_from_forgery with: :expection
@@ -79,11 +81,6 @@ class ApplicationController < ActionController::Base
 end
 ```
 Also note how the line **protect_from_forgery with: :expection** has been commented out. This line was included in the Acebook template and the app won't run unless we comment it out.
-
-
-
-
-
 
 
 
