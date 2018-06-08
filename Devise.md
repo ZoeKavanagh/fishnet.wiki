@@ -40,7 +40,8 @@ Add the below code to **app/views/layouts/application.html.erb**
 </body>
 ```
 
-Also do the following if you would like to add fields for entering first and last name:
+Also do the following if you would like to add fields for entering first and last name:    
+
 Add below code to **app/views/devise/registrations/new.html.erb** and **/edit.html.erb**
 ```
 <div class="field">
