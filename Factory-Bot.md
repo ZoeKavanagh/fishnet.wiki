@@ -4,6 +4,10 @@ Factory bot is a gem that helps with test fixtures. Fixtures are a testing aid t
 
 Factory_bot specifically helps with very simple syntax so that's easy for us to get going with testing very quickly. 
 
+#### Setting up factory bot
+
+TBC
+
 #### How we think we need to use it
 
 Creating states for our models in a unified way that are easily referenced:
