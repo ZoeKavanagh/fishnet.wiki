@@ -1,9 +1,9 @@
 ### Devise Setup
 
 - Add the following line to the Gemfile: `gem 'devise'`
-- `bundle install`
-- `rails generate devise:install`
-- go through command prompts displayed in the terminal for manual setup
+- Run `bundle install`
+- Run `rails generate devise:install`
+- Go through the command prompts displayed in the terminal for manual setup
     - paste this in **config/environments/development.rb** file:
 
       `config.action_mailer.default_url_options = { host: 'localhost', port: 3000 }`
