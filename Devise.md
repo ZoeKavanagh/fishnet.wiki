@@ -39,12 +39,12 @@
   <%= yield %>
 </body>
 ```
-If you would like to see the corresponding Controller Action for the above methods,
+- If you would like to see the corresponding Controller Action for the above methods,
 (such as destroy_user_session_path) type `rake routes` into your terminal.
 
-If you would also like to add fields for entering first and last name, see below: 
+*Continue below if you would also like to add fields for entering first and last name*
 
-Add below code to **app/views/devise/registrations/new.html.erb** and **/edit.html.erb**
+- Add below code to **app/views/devise/registrations/new.html.erb** and **/edit.html.erb**
 ```
 <div class="field">
   <%= f.label :firstname %><br />
@@ -57,17 +57,15 @@ Add below code to **app/views/devise/registrations/new.html.erb** and **/edit.ht
 </div>
 ```
 
-To allow these new fields to be added to the database, add the following to **db/migrations/add_devise_to_...** file:
+- To allow these new fields to be added to the database, add the following to **db/migrations/add_devise_to_...** file:
 ```
 ##Custom fields
 t.string :firstname
 t.string :lastname
 ```
 
-At this stage, if we run the app and sign up, we get the below error in the terminal:
-**Unpermitted parameters: :firstname, :lastname**
-
-To resolve this, add the following to **app/controllers/application_controller.rb**:
+- At this stage, if we run the app and sign up, we get the below error in the terminal:
+**Unpermitted parameters: :firstname, :lastname**. To resolve this, add the following to **app/controllers/application_controller.rb**:
 ```
 class ApplicationController < ActionController::Base
   # protect_from_forgery with: :expection
@@ -80,7 +78,7 @@ class ApplicationController < ActionController::Base
   end
 end
 ```
-Note the line **protect_from_forgery with: :expection**. This line was included in the AceBook template but prevents the app from running. We will look into this further next week, but it has been commented out for now.
+- Note the line **protect_from_forgery with: :expection**. This line was included in the AceBook template but prevents the app from running. We will look into this further next week, but it has been commented out for now.
 
 Devise's [README](https://github.com/plataformatec/devise)
 
