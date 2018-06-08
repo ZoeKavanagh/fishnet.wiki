@@ -42,7 +42,7 @@ Add the below code to **app/views/layouts/application.html.erb**
 If you would like to see the corresponding Controller Action for the above methods,
 (such as destroy_user_session_path) type `rake routes` into your terminal.
 
-Also do the following if you would like to add fields for entering first and last name:    
+If you would also like to add fields for entering first and last name, see below: 
 
 Add below code to **app/views/devise/registrations/new.html.erb** and **/edit.html.erb**
 ```
