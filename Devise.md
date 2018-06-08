@@ -27,31 +27,31 @@
 Add the below code to **app/views/layouts/application.html.erb**
 ```
 <body>
-    <p class="notice"><%= notice %></p>
-    <p class="alert"><%= alert %></p>
+  <p class="notice"><%= notice %></p>
+  <p class="alert"><%= alert %></p>
 
-    <% if current_user %>
-      <%= link_to "Logout", destroy_user_session_path, method: :delete %>
-    <% else %>
-      <%= link_to "Register", new_user_registration_path %>
-      <%= link_to "Login", new_user_session_path %>
-    <% end %>
-    <%= yield %>
-  </body>
+  <% if current_user %>
+    <%= link_to "Logout", destroy_user_session_path, method: :delete %>
+  <% else %>
+    <%= link_to "Register", new_user_registration_path %>
+    <%= link_to "Login", new_user_session_path %>
+  <% end %>
+  <%= yield %>
+</body>
 ```
 
 Also do the following if you would like to add fields for entering first and last name:
 Add below code to **app/views/devise/registrations/new.html.erb** and **/edit.html.erb**
 ```
 <div class="field">
-    <%= f.label :firstname %><br />
-    <%= f.text_field :firstname  %>
-  </div>
+  <%= f.label :firstname %><br />
+  <%= f.text_field :firstname  %>
+</div>
 
-  <div class="field">
-    <%= f.label :lastname %><br />
-    <%= f.text_field :lastname  %>
-  </div>
+<div class="field">
+  <%= f.label :lastname %><br />
+  <%= f.text_field :lastname  %>
+</div>
 ```
 
 To allow these new fields to be added to the database, add the following to **db/migrations/add_devise_to_...** file:
