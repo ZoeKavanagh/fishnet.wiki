@@ -23,7 +23,7 @@
 - `rails generate devise User` (Or substitute 'User' for the name of the model you want. Running this will make a model file called **user.rb** and inserts 'devise_for :users' in routes.rb. This one line sets up all the default routes for User model.)
 - Then run `rails db:migrate`
 
-### Adding Sign Up / Login etc
+### Adding Registration and Login Capabilities
 Add the below code to app/views/layouts/application.html.erb
 ```
 <body>
