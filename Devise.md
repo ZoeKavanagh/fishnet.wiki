@@ -24,7 +24,7 @@
 - Then run `rails db:migrate`
 
 ### Adding Registration and Login Capabilities
-Add the below code to app/views/layouts/application.html.erb
+Add the below code to **app/views/layouts/application.html.erb**
 ```
 <body>
     <p class="notice"><%= notice %></p>
@@ -41,7 +41,7 @@ Add the below code to app/views/layouts/application.html.erb
 ```
 
 Also do the following if you would like to add fields for entering first and last name:
-Add below code to app/views/devise/registrations/new.html.erb: (and edit.html.erb)
+Add below code to **app/views/devise/registrations/new.html.erb** and **/edit.html.erb**
 ```
 <div class="field">
     <%= f.label :firstname %><br />
@@ -54,7 +54,7 @@ Add below code to app/views/devise/registrations/new.html.erb: (and edit.html.er
   </div>
 ```
 
-To allow these new fields to be added to the database, add the following to db/migrations/add_devise_to_... file:
+To allow these new fields to be added to the database, add the following to **db/migrations/add_devise_to_...** file:
 ```
 ##Custom fields
 t.string :firstname
@@ -62,9 +62,9 @@ t.string :lastname
 ```
 
 At this stage, if we run the app and sign up, we get the below error in the terminal:
-Unpermitted parameters: :firstname, :lastname
+**Unpermitted parameters: :firstname, :lastname**
 
-To overcome this, add the following to app/controllers/application_controller.rb:
+To overcome this, add the following to **app/controllers/application_controller.rb**:
 ```
 class ApplicationController < ActionController::Base
   # protect_from_forgery with: :expection
@@ -77,7 +77,7 @@ class ApplicationController < ActionController::Base
   end
 end
 ```
-Also note how the line `protect_from_forgery with: :expection` has been commented out. This line was included in the Acebook template and the app won't run unless we comment it out.
+Also note how the line **protect_from_forgery with: :expection** has been commented out. This line was included in the Acebook template and the app won't run unless we comment it out.
 
 
 
