@@ -1,5 +1,3 @@
-## Using Devise for Authentication
-
 ### Commands for Setting up Devise
 
 - Add the following line to the Gemfile: `gem 'devise'`
