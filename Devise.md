@@ -80,7 +80,7 @@ class ApplicationController < ActionController::Base
   end
 end
 ```
-Also note how the line **protect_from_forgery with: :expection** has been commented out. This line was included in the Acebook template and the app won't run unless we comment it out.
+Note the line **protect_from_forgery with: :expection** . This line was included in the Acebook template but prevents the app from running. We will look into this further next week, but it has been commented out for now.
 
 
 
