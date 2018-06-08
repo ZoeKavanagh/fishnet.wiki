@@ -23,7 +23,8 @@
 - `rails generate devise User` (Or substitute 'User' for the name of the model you want. Running this will make a model file called **user.rb** and inserts 'devise_for :users' in routes.rb. This one line sets up all the default routes for User model.)
 - Then run `rails db:migrate`
 
-## Adding Sign Up / Login etc
+### Adding Sign Up / Login etc
+Add the below code to app/views/layouts/application.html.erb
 ```
 <body>
     <p class="notice"><%= notice %></p>
@@ -38,6 +39,51 @@
     <%= yield %>
   </body>
 ```
+
+Also do the following if you would like to add fields for entering first and last name:
+Add below code to app/views/devise/registrations/new.html.erb: (and edit.html.erb)
+```
+<div class="field">
+    <%= f.label :firstname %><br />
+    <%= f.text_field :firstname  %>
+  </div>
+
+  <div class="field">
+    <%= f.label :lastname %><br />
+    <%= f.text_field :lastname  %>
+  </div>
+```
+
+To allow these new fields to be added to the database, add the following to db/migrations/add_devise_to_... file:
+```
+##Custom fields
+t.string :firstname
+t.string :lastname
+```
+
+At this stage, if we run the app and sign up, we get the below error in the terminal:
+Unpermitted parameters: :firstname, :lastname
+
+To overcome this, add the following to app/controllers/application_controller.rb:
+```
+class ApplicationController < ActionController::Base
+  # protect_from_forgery with: :expection
+
+  before_action :configure_permitted_parameters, if: :devise_controller?
+
+  def configure_permitted_parameters
+    devise_parameter_sanitizer.permit(:sign_up, keys: [:firstname, :lastname])
+    devise_parameter_sanitizer.permit(:account_update, keys: [:firstname, :lastname])
+  end
+end
+```
+Also note how the line `protect_from_forgery with: :expection` has been commented out. This line was included in the Acebook template and the app won't run unless we comment it out.
+
+
+
+
+
+
 
 
 
