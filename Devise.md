@@ -1,5 +1,6 @@
-### Devise Setup
 Devise's [README](https://github.com/plataformatec/devise)
+
+### Devise Setup
 
 - Add the following line to the Gemfile: `gem 'devise'`
 - Run `bundle install`
