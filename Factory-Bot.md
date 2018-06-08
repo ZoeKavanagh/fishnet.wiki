@@ -10,7 +10,7 @@ TBC
 
 #### How we think we need to use it
 
-Creating states for our models in a unified way that are easily referenced:
+**Creating states for our models in a unified way that are easily referenced:**
 ```ruby
 # spec/support/factories.rb
 
@@ -22,3 +22,11 @@ FactoryBot.define do
 end
 ```
 
+**create**
+```ruby
+before (:each) do
+  create(:post)
+end
+```
+
+This magic works.
