@@ -24,7 +24,7 @@
 - Then run `rails db:migrate`
 
 ### Adding Registration and Login Capabilities
-Add the below code to **app/views/layouts/application.html.erb**
+- Add the below code to **app/views/layouts/application.html.erb**
 ```
 <body>
   <p class="notice"><%= notice %></p>
